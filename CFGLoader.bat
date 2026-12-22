@@ -418,12 +418,12 @@ echo.
 set /p RDMF=Select Option: 
 
 if "%RDMF%"=="1" ( call :Header
-xcopy Ragdolls\NormMFOn "%GameDir%"\APBGame\Config /s /e /y /q
+xcopy Ragdolls\NormMFOn "%GameDir%"\APBGame\Config\ /s /e /y /q
 timeout 2
 goto Customisation )
 
 if "%RDMF%"=="2" ( call :Header
-xcopy Ragdolls\NormMFOff "%GameDir%"\APBGame\Config /s /e /y /q
+xcopy Ragdolls\NormMFOff "%GameDir%"\APBGame\Config\ /s /e /y /q
 timeout 2
 goto Customisation )
 
@@ -447,12 +447,12 @@ echo.
 set /p NNPCRD=Select Option: 
 
 if "%NNPCRD%"=="1" ( call :Header
-xcopy Ragdolls\NoNPCMFOn "%GameDir%"\APBGame\Config /s /e /y /q
+xcopy Ragdolls\NoNPCMFOn "%GameDir%"\APBGame\Config\ /s /e /y /q
 timeout 2
 goto Customisation )
 
 if "%NNPCRD%"=="2" ( call :Header
-xcopy Ragdolls\NoNPCMFOff "%GameDir%"\APBGame\Config /s /e /y /q
+xcopy Ragdolls\NoNPCMFOff "%GameDir%"\APBGame\Config\ /s /e /y /q
 timeout 2
 goto Customisation )
 
@@ -476,12 +476,12 @@ echo.
 set /p NRD=Select Option: 
 
 if "%NRD%"=="1" ( call :Header
-xcopy Ragdolls\NoneMFOn "%GameDir%"\APBGame\Config /s /e /y /q
+xcopy Ragdolls\NoneMFOn "%GameDir%"\APBGame\Config\ /s /e /y /q
 timeout 2
 goto Customisation )
 
 if "%NRD%"=="2" ( call :Header
-xcopy Ragdolls\NoneMFOff "%GameDir%"\APBGame\Config /s /e /y /q
+xcopy Ragdolls\NoneMFOff "%GameDir%"\APBGame\Config\ /s /e /y /q
 timeout 2
 goto Customisation )
 
@@ -503,7 +503,7 @@ goto Customisation
 
 :UI
 call :Header
-xcopy TransparentUI "%GameDir%"\APBGame\Config /s /e /y /q
+xcopy TransparentUI "%GameDir%"\APBGame\Config\ /s /e /y /q
 timeout 2
 goto Customisation
 
