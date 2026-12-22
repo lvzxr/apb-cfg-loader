@@ -93,6 +93,9 @@ This doesn't fully remove the UI background but does make it far less visible, i
 > [!IMPORTANT]
 > Using transparent UI will make certain UI elements in the some of the editors completely invisible. This mainly applies to selecting colours on tattoo's though if you do hover over the regular locations for the squares you can partially see what you're selecting.
 
+> [!IMPORTANT]
+> Use of transparent UI can cause issues when utilising configs that apply icons in various parts of the interface, it is recommended to not use this if you wish to ensure those icons will always appear properly.
+
 # Manual Install
 - Graphics: Place `APBCompat.ini` in `APBGame/Config`
 - Keybinds: Place `APBGame` in the root `APB Reloaded` folder
@@ -117,7 +120,7 @@ This doesn't fully remove the UI background but does make it far less visible, i
 - writch :rabbit: - Updating Vehicle+Weapon stats / APB Gallery
 - jmilos :japanese_goblin: - Combat / Vehicle keybinds
 - myamai :space_invader: - Creating localization resources
-- AltShadow :fox_face: - Weapon icons in UI elements
+- AltShadow :fox_face: - Weapon icons + Equipment icons in UI elements
 
 ### [Flaws APB Config](https://github.com/flawsv/apb)
 
